@@ -69,7 +69,7 @@ def main():
 
     # 2. Collect Resume Files
     resume_files = []
-    valid_extensions = {".pdf", ".docx", ".doc", ".txt"}
+    valid_extensions = {".pdf", ".docx", ".txt"}
 
     if os.path.isfile(args.resumes):
         resume_files = [args.resumes]

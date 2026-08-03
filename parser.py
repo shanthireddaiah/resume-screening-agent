@@ -96,7 +96,7 @@ def extract_text(filepath: str) -> str:
     ext = os.path.splitext(filepath)[1].lower()
     if ext == ".pdf":
         return extract_text_from_pdf(filepath)
-    elif ext in [".docx", ".doc"]:
+    elif ext == ".docx":
         return extract_text_from_docx(filepath)
     elif ext == ".txt":
         return extract_text_from_txt(filepath)
