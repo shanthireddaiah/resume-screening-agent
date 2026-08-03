@@ -1,0 +1,17 @@
+Charlie Brown
+Email: charlie.brown@example.com | Phone: (555) 456-7890
+
+OBJECTIVE
+Junior Frontend Developer seeking opportunities to build responsive web applications.
+
+WORK EXPERIENCE
+Junior Web Developer | WebCraft LLC (2023 - Present)
+- Built interactive web UI components using React, JavaScript, HTML, and CSS.
+- Collaborated with design team using Git for codebase management.
+- 1 year experience in web development.
+
+EDUCATION
+Bachelor's in Information Technology
+
+SKILLS
+React, JavaScript, HTML, CSS, Git

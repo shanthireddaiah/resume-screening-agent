@@ -1,0 +1,56 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 799 >>
+stream
+BT
+/F1 11 Tf
+36 750 Td
+14 TL
+(Diana Prince) '
+(Email: diana.prince@example.com | Phone: \(555\) 777-8888) '
+() '
+(PROFESSIONAL SUMMARY) '
+(Senior AI Researcher with 5 years experience specializing in Deep Learning,) '
+(Python, PyTorch, Scikit-Learn, Docker, MLOps, SQL, and AWS infrastructure.) '
+() '
+(WORK EXPERIENCE) '
+(AI Research Engineer | Tech AI Lab \(2019 - Present\)) '
+(- Architected deep learning models with PyTorch and Scikit-Learn.) '
+(- Deployed containerized models with Docker and MLOps tools on AWS.) '
+(- Wrote complex SQL pipelines for data ingestion.) '
+(- 5 years experience in machine learning and data engineering.) '
+() '
+(EDUCATION) '
+(Master's in Data Science) '
+() '
+(TECHNICAL SKILLS) '
+(Python, PyTorch, Scikit-Learn, MLOps, Docker, SQL, Deep Learning, AWS, Git) '
+ET
+
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 0000 n 
+0000000058 0000 n 
+0000000115 0000 n 
+0000000241 0000 n 
+0000000311 0000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1161
+%%EOF

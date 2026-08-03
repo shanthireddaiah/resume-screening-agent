@@ -1,0 +1,19 @@
+Alice Smith
+Email: alice.smith@example.com | Phone: (555) 012-3456 | Location: San Francisco, CA
+
+PROFESSIONAL SUMMARY
+Senior Machine Learning Engineer with 6+ years of experience building and deploying scalable AI systems in production. Expert in Python, PyTorch, Scikit-Learn, MLOps, Docker, and cloud deployments on AWS.
+
+WORK EXPERIENCE
+Lead ML Engineer | AI Innovations Inc. (2020 - Present)
+- Led a team of 4 engineers building NLP solutions using PyTorch, Transformers, and HuggingFace.
+- Built automated MLOps pipelines and deployed microservices via Docker and Kubernetes using CI/CD.
+- Designed high-throughput REST API endpoints in Python using FastAPI for real-time model inference.
+- Handled SQL databases (PostgreSQL) and AWS cloud infrastructure for dataset processing.
+- 6 years of experience in Machine Learning and software development.
+
+EDUCATION
+Master's in Computer Science, Stanford University (2018)
+
+TECHNICAL SKILLS
+Python, PyTorch, Scikit-Learn, MLOps, Docker, SQL, NLP, Deep Learning, Transformers, AWS, CI/CD, REST API, Git, Linux
