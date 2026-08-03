@@ -1,0 +1,15 @@
+# Python virtual environments & bytecode
+.venv/
+env/
+venv/
+__pycache__/
+*.pyc
+
+# Local runtime outputs (sample results under samples/ are retained as demo)
+results/
+
+# IDE / OS specific files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
