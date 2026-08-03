@@ -1,4 +1,4 @@
-# Python virtual environments & bytecode
+# Virtual environments & bytecode
 .venv/
 env/
 venv/
@@ -6,7 +6,7 @@ __pycache__/
 *.pyc
 
 # Local runtime outputs (sample results under samples/ are retained as demo)
-results/
+/results/
 
 # IDE / OS specific files
 .vscode/

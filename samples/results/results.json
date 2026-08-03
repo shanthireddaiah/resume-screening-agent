@@ -1,0 +1,115 @@
+[
+  {
+    "candidate_name": "Alice Smith",
+    "final_score": 77.77,
+    "matched_skills": [
+      "aws",
+      "ci/cd",
+      "deep learning",
+      "docker",
+      "huggingface",
+      "machine learning",
+      "mlops",
+      "nlp",
+      "python",
+      "pytorch",
+      "rest api",
+      "scikit-learn",
+      "sql",
+      "transformers"
+    ],
+    "missing_skills": [],
+    "reasoning": "Candidate achieved a TF-IDF similarity of 55.5% with 14/14 required skills matched (aws, ci/cd, deep learning, docker, huggingface, machine learning, mlops, nlp, python, pytorch, rest api, scikit-learn, sql, transformers). Brings 6.0 years experience relative to target 5.0 years (matched missing skills: none)."
+  },
+  {
+    "candidate_name": "Diana Prince",
+    "final_score": 65.1,
+    "matched_skills": [
+      "aws",
+      "deep learning",
+      "docker",
+      "machine learning",
+      "mlops",
+      "python",
+      "pytorch",
+      "scikit-learn",
+      "sql"
+    ],
+    "missing_skills": [
+      "ci/cd",
+      "huggingface",
+      "nlp",
+      "rest api",
+      "transformers"
+    ],
+    "reasoning": "Candidate achieved a TF-IDF similarity of 51.6% with 9/14 required skills matched (aws, deep learning, docker, machine learning, mlops, python, pytorch, scikit-learn, sql). Brings 5.0 years experience relative to target 5.0 years (matched missing skills: ci/cd, huggingface, nlp, rest api, transformers)."
+  },
+  {
+    "candidate_name": "Bob Jones",
+    "final_score": 27.97,
+    "matched_skills": [
+      "machine learning",
+      "python",
+      "scikit-learn",
+      "sql"
+    ],
+    "missing_skills": [
+      "aws",
+      "ci/cd",
+      "deep learning",
+      "docker",
+      "huggingface",
+      "mlops",
+      "nlp",
+      "pytorch",
+      "rest api",
+      "transformers"
+    ],
+    "reasoning": "Candidate achieved a TF-IDF similarity of 14.8% with 4/14 required skills matched (machine learning, python, scikit-learn, sql). Brings 3.0 years experience relative to target 5.0 years (matched missing skills: aws, ci/cd, deep learning, docker, huggingface, mlops, nlp, pytorch, rest api, transformers)."
+  },
+  {
+    "candidate_name": "Evans Wright",
+    "final_score": 18.09,
+    "matched_skills": [
+      "python",
+      "sql"
+    ],
+    "missing_skills": [
+      "aws",
+      "ci/cd",
+      "deep learning",
+      "docker",
+      "huggingface",
+      "machine learning",
+      "mlops",
+      "nlp",
+      "pytorch",
+      "rest api",
+      "scikit-learn",
+      "transformers"
+    ],
+    "reasoning": "Candidate achieved a TF-IDF similarity of 11.6% with 2/14 required skills matched (python, sql). Brings 2.0 years experience relative to target 5.0 years (matched missing skills: aws, ci/cd, deep learning, docker, huggingface, machine learning, mlops, nlp, pytorch, rest api, scikit-learn, transformers)."
+  },
+  {
+    "candidate_name": "Charlie Brown",
+    "final_score": 7.39,
+    "matched_skills": [],
+    "missing_skills": [
+      "aws",
+      "ci/cd",
+      "deep learning",
+      "docker",
+      "huggingface",
+      "machine learning",
+      "mlops",
+      "nlp",
+      "python",
+      "pytorch",
+      "rest api",
+      "scikit-learn",
+      "sql",
+      "transformers"
+    ],
+    "reasoning": "Candidate achieved a TF-IDF similarity of 6.8% with 0/14 required skills matched (none). Brings 1.0 years experience relative to target 5.0 years (matched missing skills: aws, ci/cd, deep learning, docker, huggingface, machine learning, mlops, nlp, python, pytorch, rest api, scikit-learn, sql, transformers)."
+  }
+]
